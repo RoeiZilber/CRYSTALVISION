@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "crystalvision",
+  "version": "${version}",
+  "name": "CrystalVision",
+  "description": "Premium Crystal PvP client mod: ClickGUI, combat HUD and visual modules. 100% legit - no automation, no unfair advantages.",
+  "authors": ["CrystalVision"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.crystalvision.CrystalVisionClient"]
+  },
+  "mixins": ["crystalvision.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
